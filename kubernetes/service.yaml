@@ -5,7 +5,7 @@ metadata:
   name: html-service
 
 spec:
-  type: LoadBalancer
+  type: NodePort
 
   selector:
     app: html-app
@@ -14,3 +14,4 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 80
+
