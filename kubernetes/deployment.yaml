@@ -19,6 +19,7 @@ spec:
     spec:
       containers:
         - name: html-container
-          image: YOUR_ECR_IMAGE_URL:v1
+          image: malvika3138/eks-html-app:v1
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
